@@ -1,0 +1,9 @@
+#include <stdio.h>
+
+/* This is a multi-line
+   comment */
+int main() {
+    // Print hello
+    printf("Hello\n");
+    return 0;
+}
